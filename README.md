@@ -517,6 +517,7 @@ This Bayesian formulation enables:
 - [Cognition | Don't Build Multi-Agents](https://cognition.ai/blog/dont-build-multi-agents)
 - [从Prompt Engineering到Context Engineering - 53AI-AI知识库|大模型知识库|大模型训练|智能体开发](https://www.53ai.com/news/tishicikuangjia/2025062727685.html)
 - [What Is Context Engineering?](https://www.outcomeops.ai/context-engineering)
+- [Where the Tokens Actually Go: Measuring a Claude Code Session](https://mm7382.github.io/pec-ai-agent-training/journal-where-the-tokens-go.html) - Breaks an 82k-token context window into messages (73%), fixed tool/skill/memory overhead and deferred tools, separating per-turn costs from one-time ones.
 
 ### Social Media & Talks
 
