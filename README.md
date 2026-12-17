@@ -1467,6 +1467,8 @@ Coding agents have made project memory concrete. In practice, memory now often l
     </li>
 <li><i><b>Episodic Memory in AI Agents Poses Risks that Should Be Studied and Mitigated</b></i>, Christiano et al., <a href="https://arxiv.org/abs/2401.11739" target="_blank"><img src="https://img.shields.io/badge/arXiv-2024.10-red" alt="arXiv Badge"></a>
     </li>
+<li><i><b>The Generative Horizon: Applied Hermeneutics, Linguistic Attractors, and the Limits of Model Self-Report</b></i>, Bosch, <a href="https://doi.org/10.5281/zenodo.21659634" target="_blank"><img src="https://img.shields.io/badge/Zenodo-2026.07-blue" alt="Zenodo Badge"></a>
+    </li>
 <li><i><b>Larimar: Large Language Models with Episodic Memory Control</b></i>, Goyal et al., <a href="https://arxiv.org/abs/2403.11901" target="_blank"><img src="https://img.shields.io/badge/ICML-2024.03-blue" alt="ICML Badge"></a>
     </li>
 <li><i><b>EM-LLM: Human-like Episodic Memory for Infinite Context LLMs</b></i>, Anonymous et al., <a href="https://arxiv.org/abs/2407.09450" target="_blank"><img src="https://img.shields.io/badge/ICLR-2024.07-blue" alt="ICLR Badge"></a>
