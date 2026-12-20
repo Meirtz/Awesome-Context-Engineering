@@ -1438,6 +1438,10 @@ Coding agents have made project memory concrete. In practice, memory now often l
     </li>
 <li><i><b>Memory-Augmented Generative Adversarial Transformers</b></i>, Anonymous et al., <a href="https://arxiv.org/abs/2402.19218" target="_blank"><img src="https://img.shields.io/badge/arXiv-2024.02-red" alt="arXiv Badge"></a>
     </li>
+<li><i><b>EviLoom: Query-Time Evidence Weaving from Multimodal Memory</b></i>, Xu et al., <a href="https://arxiv.org/abs/2612.26268" target="_blank"><img src="https://img.shields.io/badge/arXiv-2026.12-red" alt="arXiv Badge"></a>
+    <a href="https://github.com/Danielxu0208/EviLoom" target="_blank">
+  		<img src="https://img.shields.io/github/stars/Danielxu0208/EviLoom.svg?style=social" alt="GitHub stars">
+    </a></li>
 </ul>
 
 <b>Memory Interchange Standards</b>
