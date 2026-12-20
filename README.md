@@ -1618,6 +1618,7 @@ Open protocols have become a major part of agent engineering. In practice, moder
     </a>
 </li>
 <li><i><b>Not Human Search</b></i> — Search engine for agent-ready sites and MCP servers, with live MCP verification and agentic-readiness scoring. <a href="https://nothumansearch.ai/" target="_blank"><img src="https://img.shields.io/badge/Tool-2026-blue" alt="Tool Badge"></a></li>
+<li><i><b>Health Vietnam</b></i> — Agent-ready bilingual medical knowledge base, 5 installable <code>SKILL.md</code> skills, 16 core WHO Asia-Pacific calculators, 15-language directory, and zero-auth Streamable HTTP MCP server (<code>https://healthvietnam.com/mcp</code>). <a href="https://github.com/healthvietnam/healthvietnam.com" target="_blank"><img src="https://img.shields.io/badge/GitHub-2026-white" alt="GitHub Badge"></a> <a href="https://healthvietnam.com/llms.txt" target="_blank"><img src="https://img.shields.io/badge/llms.txt-CC_BY_4.0-blue" alt="llms.txt Badge"></a></li>
 </ul>
 
 
