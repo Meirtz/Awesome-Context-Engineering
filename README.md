@@ -800,6 +800,10 @@ In the agent era, context engineering increasingly means **runtime context manag
     <a href="https://github.com/juyterman1000/entroly" target="_blank">
   		<img src="https://img.shields.io/github/stars/juyterman1000/entroly.svg?style=social" alt="GitHub stars">
     </a></li>
+<li><i><b>MCPXray: Local MCP Context-Window Token Profiler &amp; Switchboard</b></i> — Discovers MCP configs across Claude Code, Cursor, VS Code, Windsurf, and Gemini CLI, runs opt-in JSON-RPC <code>tools/list</code> introspection to measure exact per-server and per-tool context overhead, flags plaintext secrets and duplicate tool names, and provides non-destructive switchboard profiles (with <code>.bak</code> backups) to cut MCP token bloat. <a href="https://github.com/VSForce/mcpxray" target="_blank"><img src="https://img.shields.io/badge/Tool-2026-green" alt="Tool Badge"></a>
+    <a href="https://github.com/VSForce/mcpxray" target="_blank">
+  		<img src="https://img.shields.io/github/stars/VSForce/mcpxray.svg?style=social" alt="GitHub stars">
+    </a></li>
 </ul>
 
 <b>Production Design Questions</b>
