@@ -796,6 +796,7 @@ In the agent era, context engineering increasingly means **runtime context manag
 
 <b>Context Optimization Engines</b>
 <ul>
+<li><i><b>Claude Limit Saver</b></i> — Local Rust CLI (zero dependencies, MIT) for prompt/context compression, token estimation, chat summarization, log/JSON compaction, and budget tracking to make Claude usage limits last longer. <a href="https://github.com/aaqilmohamedkt/claude-limit-saver" target="_blank"><img src="https://img.shields.io/badge/Tool-2026-green" alt="Tool Badge"></a> <a href="https://github.com/aaqilmohamedkt/claude-limit-saver" target="_blank"><img src="https://img.shields.io/github/stars/aaqilmohamedkt/claude-limit-saver.svg?style=social" alt="GitHub stars"></a></li>
 <li><i><b>Entroly: The Context Engineering Engine for AI Coding Agents</b></i> — Information-theoretic context optimization — 78% fewer tokens, 100% codebase visibility, reinforcement learning, Rust engine (<10ms). MCP server + HTTP proxy. Works with Cursor, Claude Code, Copilot, OpenClaw. <a href="https://github.com/juyterman1000/entroly" target="_blank"><img src="https://img.shields.io/badge/Tool-2025-green" alt="Tool Badge"></a>
     <a href="https://github.com/juyterman1000/entroly" target="_blank">
   		<img src="https://img.shields.io/github/stars/juyterman1000/entroly.svg?style=social" alt="GitHub stars">
