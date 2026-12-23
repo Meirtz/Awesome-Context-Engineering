@@ -800,6 +800,10 @@ In the agent era, context engineering increasingly means **runtime context manag
     <a href="https://github.com/juyterman1000/entroly" target="_blank">
   		<img src="https://img.shields.io/github/stars/juyterman1000/entroly.svg?style=social" alt="GitHub stars">
     </a></li>
+<li><i><b>ctxcache: In-Process Prompt-Cache Wrapper with Per-Session Cost Reporting</b></i> — Keeps an agent's prompt cache warm by moving volatile fields out of the cached prefix, and reports tokens read from cache and dollars spent per session from the provider's own usage fields. Python, wraps OpenAI, Anthropic and Amazon Bedrock clients in-process; Apache-2.0. <a href="https://github.com/jishmisc28/ctxcache" target="_blank"><img src="https://img.shields.io/badge/Tool-2026-green" alt="Tool Badge"></a>
+    <a href="https://github.com/jishmisc28/ctxcache" target="_blank">
+  		<img src="https://img.shields.io/github/stars/jishmisc28/ctxcache.svg?style=social" alt="GitHub stars">
+    </a></li>
 </ul>
 
 <b>Production Design Questions</b>
