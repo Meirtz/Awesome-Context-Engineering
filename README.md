@@ -800,6 +800,7 @@ In the agent era, context engineering increasingly means **runtime context manag
     <a href="https://github.com/juyterman1000/entroly" target="_blank">
   		<img src="https://img.shields.io/github/stars/juyterman1000/entroly.svg?style=social" alt="GitHub stars">
     </a></li>
+<li><i><b>RebillGraph</b></i>, chakri52, local Python profiler for coding agent context rebilling, repeated tool output, near duplicates and compaction cost. MIT licensed, no telemetry, alpha release. <a href="https://github.com/chakri52/Rebill-Graph" target="_blank"><img src="https://img.shields.io/github/stars/chakri52/Rebill-Graph.svg?style=social" alt="GitHub stars"></a></li>
 </ul>
 
 <b>Production Design Questions</b>
